@@ -1,17 +1,26 @@
 import { Braces, Cloud, Code, Container, Database, Server, Smartphone } from 'lucide-react';
 import { Card, CardContent } from '../ui/card';
+import KotlinIcon from '@/app/assets/Kotlin.svg';
+import Image from 'next/image';
+import GolangIcon from '@/app/assets/GO.svg'
+import FirebaseIcon from '@/app/assets/Firebase.svg'
+import DockerIcon from '@/app/assets/Docker.svg'
+import AndroidIcon from '@/app/assets/android.svg'
+import AzureIcon from '@/app/assets/Azure.svg'
 
 const skills = [
-  { name: 'JavaScript', icon: <Braces className="h-8 w-8" /> },
-  { name: 'TypeScript', icon: <Braces className="h-8 w-8" /> },
-  { name: 'React', icon: <Smartphone className="h-8 w-8" /> },
-  { name: 'Next.js', icon: <Server className="h-8 w-8" /> },
-  { name: 'Node.js', icon: <Server className="h-8 w-8" /> },
-  { name: 'Python', icon: <Code className="h-8 w-8" /> },
-  { name: 'SQL', icon: <Database className="h-8 w-8" /> },
-  { name: 'MongoDB', icon: <Database className="h-8 w-8" /> },
-  { name: 'Docker', icon: <Container className="h-8 w-8" /> },
-  { name: 'AWS', icon: <Cloud className="h-8 w-8" /> },
+  // { name: 'JavaScript', icon: <Braces className="h-8 w-8" /> },
+  // { name: 'TypeScript', icon: <Braces className="h-8 w-8" /> },
+  // { name: 'React', icon: <Smartphone className="h-8 w-8" /> },
+  // { name: 'Next.js', icon: <Server className="h-8 w-8" /> },
+  { name: 'Kotlin', icon: <Image src={KotlinIcon} alt="Kotlin" width={32} height={32}/> },
+  {name: 'GO', icon: <Image src={GolangIcon} alt="Go icon" height={32}/>},
+  {name: 'Firebase', icon: <Image src={FirebaseIcon} alt="Firebase icon" height={32}/>},
+  { name: 'Docker', icon: <Image src={DockerIcon} alt="Docker Icon" height={32} /> },
+  { name: 'Android', icon: <Image src={AndroidIcon} alt="Android Icon" height={32} /> },
+  { name: 'Microsoft Azure', icon: <Image src={AzureIcon} alt="Azure Icon" height={32} /> },
+  // { name: 'Docker', icon: <Container className="h-8 w-8" /> },
+  // { name: 'AWS', icon: <Cloud className="h-8 w-8" /> },
 ];
 
 export function SkillsSection() {

@@ -6,7 +6,7 @@ export function Header() {
   const navLinks = [
     { href: '#projects', label: 'Projects' },
     { href: '#skills', label: 'Skills' },
-    { href: '#contact', label: 'Contact' },
+    // { href: '#contact', label: 'Contact' },
   ];
 
   return (
@@ -29,9 +29,9 @@ export function Header() {
           </nav>
         </div>
         <div className="flex items-center gap-4">
-          <Button asChild>
+          {/* <Button asChild>
             <Link href="/personalize">Personalize</Link>
-          </Button>
+          </Button> */}
         </div>
       </div>
     </header>
