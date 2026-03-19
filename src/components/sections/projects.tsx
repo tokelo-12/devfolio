@@ -6,25 +6,25 @@ import { Github } from 'lucide-react';
 
 const projects = [
   {
-    title: 'Project One',
-    description: 'A cutting-edge e-commerce platform built with Next.js, featuring real-time inventory updates and a seamless checkout experience.',
+    title: 'Vodacom M-Pesa Payments API integration',
+    description: 'A demonstration backend application in GO of the integration of the Vodacom M-pesa payments API.',
     imageId: 'project-1',
-    githubUrl: '#',
-    demoUrl: '#',
+    githubUrl: 'https://github.com/tokelo-12/vodacom-mpesa-api-integration',
+    // demoUrl: '#',
   },
   {
-    title: 'Project Two',
-    description: 'A social media dashboard that provides in-depth analytics and content scheduling capabilities for multiple platforms.',
+    title: 'Bonolo AI: Multilingual Telkom Support 🇿🇦',
+    description: 'An AI-powered Voice-activated customer support for telecommunications (teleco) services in all major SA indigenous languages.',
     imageId: 'project-2',
-    githubUrl: '#',
-    demoUrl: '#',
+    githubUrl: 'https://github.com/tokelo-12/telkom-hack-bonolo',
+    demoUrl: 'https://bonolo-ai-ai.netlify.app/',
   },
   {
-    title: 'Project Three',
-    description: 'An open-source data visualization library that simplifies creating complex charts and graphs with React.',
+    title: 'Weather Application in Go',
+    description: 'A GO server exposing a REST endpoint for retrieving current weather data. It utilizes a sync map as a cache for efficient data storage and retrieval.',
     imageId: 'project-3',
-    githubUrl: '#',
-    demoUrl: '#',
+    githubUrl: 'https://github.com/Tokelo-s-Evil-corp/golang-weather-api-bff',
+    // demoUrl: '#',
   },
 ];
 
